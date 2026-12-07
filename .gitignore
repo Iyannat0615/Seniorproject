@@ -1,0 +1,7 @@
+.vs/
+__pycache__/
+*.pyc
+*.pyproj
+portfolio_dashboard_v2.py
+portfolio_dashboard_v3.py
+portfolio_optimizer.py
